@@ -20,6 +20,13 @@ node scripts/verify.mjs http://localhost:4330 http://localhost:4331 http://local
 
 The last run passed 491 of 491 checks. It covers 15 routes at 360, 390, 768, 1024, 1280 and 1440 px, 13 journeys, readable button contrast, phone behaviour, reduced motion and all three delivery modes. Screenshots are saved in `verification/`.
 
+## Live site
+
+- Repo: https://github.com/alexcheongwebdesign/seri-kemas (public)
+- Live: https://alexcheongwebdesign.github.io/seri-kemas/
+- Every push to `main` rebuilds and redeploys through `.github/workflows/pages.yml` (Pages source: GitHub Actions). The workflow sets `PAGES_BASE=/seri-kemas/`; locally the site still serves from `/`.
+- Deep links such as `/seri-kemas/services/deep-cleaning` are served by a copy of `index.html` saved as `404.html`. Visitors see the right page, but the HTTP status is 404, which is fine while `noindex` is on. Move to a host with real rewrites before indexing.
+
 ## Identity
 
 - **Type:** Bricolage Grotesque for display and Plus Jakarta Sans for text, both self-hosted through @fontsource.
