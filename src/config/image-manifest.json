@@ -1,0 +1,136 @@
+{
+  "bathroom": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "ratio": 0.75
+  },
+  "bedroom": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "ratio": 0.75
+  },
+  "grout": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "hero": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "hob": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "hood": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "ratio": 0.75
+  },
+  "kit": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "kitchen-after": {
+    "widths": [
+      640,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "kitchen-before": {
+    "widths": [
+      640,
+      1280
+    ],
+    "ratio": 1.3333
+  },
+  "kitchen-clean": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "living": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "move-cabinet": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "ratio": 0.75
+  },
+  "move-window": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "office-desks": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "reno-dust": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  },
+  "reno-film": {
+    "widths": [
+      480,
+      800,
+      1200
+    ],
+    "ratio": 0.75
+  },
+  "team": {
+    "widths": [
+      640,
+      1280,
+      1920
+    ],
+    "ratio": 1.7778
+  }
+}
